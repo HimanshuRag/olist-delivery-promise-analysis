@@ -1,0 +1,2 @@
+delivered_orders,late_orders,late_delivery_rate,on_time_delivery_rate,avg_days_late_when_late,median_days_late_when_late,avg_delivery_days,median_delivery_days,avg_promised_days,avg_days_vs_promise,avg_review_score,low_review_share,orders_without_review
+96203,6531.0,0.0679,0.9321,10.62,7.0,12.54,10.21,24.28,-11.81,4.156,0.128,643

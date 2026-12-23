@@ -1,0 +1,10 @@
+{
+  "delivered_orders": 96203,
+  "late_orders": 6531,
+  "late_delivery_rate": 0.0679,
+  "repeat_purchase_test": {
+    "chi_square": 2.368,
+    "p_value_chi_square": 0.1238,
+    "p_value_fisher": 0.137
+  }
+}
