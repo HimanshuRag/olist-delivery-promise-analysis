@@ -1,0 +1,12 @@
+# Raw data is downloaded by scripts/download_data.sh and not committed (~60 MB)
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# DuckDB / OS
+*.duckdb
+.DS_Store
