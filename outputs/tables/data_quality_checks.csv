@@ -1,0 +1,12 @@
+check_id,rule,exceptions,handling
+1,Orders: order_id is unique,0,Reject duplicates if any
+2,Delivered orders missing a customer delivery date,8,Excluded: lateness cannot be measured
+3,Delivered orders missing carrier hand-off or approval timestamp,16,Kept for promise KPIs; excluded from stage timing only
+4,Delivered orders where customer delivery is before carrier hand-off,23,Flagged: stage timing set to NULL for these orders
+5,Delivered orders where carrier hand-off is before payment approval,1350,Flagged: stage timing set to NULL for these orders
+6,Orders with no line items,775,Kept; seller and value fields are NULL
+7,Orders with more than one seller,1278,Counted once per seller in the seller view
+8,Orders with more than one review,547,Resolved: latest review per order is used
+9,Reviews whose order_id is not in orders,0,Ignored
+10,Orders placed before 2017-01-01 or from 2018-09-01 (incomplete months),349,Excluded from the analysis window
+11,"Orders not in delivered status (cancelled, shipped, unavailable, etc.)",2963,Excluded: no customer delivery date to compare with the promise
