@@ -1,0 +1,3 @@
+delivery_outcome,orders,avg_approval_days,avg_handling_days,avg_transit_days,median_handling_days,median_transit_days,avg_total_days,avg_promised_days,seller_late_handoff_rate
+On time or early,89672,0.42,2.62,7.99,1.79,6.95,10.98,24.36,0.075
+Late,6531,0.51,5.55,27.9,3.07,26.2,33.94,23.28,0.277

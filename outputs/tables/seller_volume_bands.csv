@@ -1,0 +1,4 @@
+seller_volume_band,sellers,seller_orders,late_seller_orders,late_rate,sellers_with_late_rate_15pct_plus
+1. Under 10 orders,1712,5927.0,403.0,0.068,253.0
+2. 10-29 orders,608,10180.0,658.0,0.065,74.0
+3. 30+ orders,625,81434.0,5483.0,0.067,37.0
